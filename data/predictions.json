@@ -1,5 +1,136 @@
 {
-  "generated": "2026-12-10T21:32:33.140261+00:00",
+  "generated": "2026-12-11T22:34:20.128448+00:00",
   "league": "E0",
-  "predictions": []
+  "predictions": [
+    {
+      "date": "12/12/2026",
+      "time": "15:00",
+      "home": "Fulham",
+      "away": "Brentford",
+      "p_home": 0.242,
+      "p_draw": 0.273,
+      "p_away": 0.485,
+      "xg_home": 0.9,
+      "xg_away": 1.4,
+      "pick": "Away win",
+      "confidence": 0.485
+    },
+    {
+      "date": "12/12/2026",
+      "time": "15:00",
+      "home": "Ipswich",
+      "away": "Newcastle",
+      "p_home": 0.285,
+      "p_draw": 0.223,
+      "p_away": 0.492,
+      "xg_home": 1.4,
+      "xg_away": 1.9,
+      "pick": "Away win",
+      "confidence": 0.492
+    },
+    {
+      "date": "12/12/2026",
+      "time": "15:00",
+      "home": "Liverpool",
+      "away": "Leeds",
+      "p_home": 0.418,
+      "p_draw": 0.284,
+      "p_away": 0.298,
+      "xg_home": 1.25,
+      "xg_away": 1.01,
+      "pick": "Home win",
+      "confidence": 0.418
+    },
+    {
+      "date": "12/12/2026",
+      "time": "17:30",
+      "home": "Man City",
+      "away": "Chelsea",
+      "p_home": 0.679,
+      "p_draw": 0.162,
+      "p_away": 0.159,
+      "xg_home": 2.79,
+      "xg_away": 1.33,
+      "pick": "Home win",
+      "confidence": 0.679
+    },
+    {
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "p_home": 0.521,
+      "p_draw": 0.278,
+      "p_away": 0.201,
+      "xg_home": 1.38,
+      "xg_away": 0.74,
+      "pick": "Home win",
+      "confidence": 0.521
+    },
+    {
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home": "Brighton",
+      "away": "Everton",
+      "p_home": 0.628,
+      "p_draw": 0.231,
+      "p_away": 0.141,
+      "xg_home": 1.73,
+      "xg_away": 0.67,
+      "pick": "Home win",
+      "confidence": 0.628
+    },
+    {
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home": "Sunderland",
+      "away": "Nott'm Forest",
+      "p_home": 0.309,
+      "p_draw": 0.309,
+      "p_away": 0.382,
+      "xg_home": 0.92,
+      "xg_away": 1.06,
+      "pick": "Away win",
+      "confidence": 0.382
+    },
+    {
+      "date": "13/12/2026",
+      "time": "16:30",
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "p_home": 0.303,
+      "p_draw": 0.221,
+      "p_away": 0.476,
+      "xg_home": 1.49,
+      "xg_away": 1.91,
+      "pick": "Away win",
+      "confidence": 0.476
+    },
+    {
+      "date": "13/12/2026",
+      "time": "19:00",
+      "home": "Crystal Palace",
+      "away": "Man United",
+      "p_home": 0.362,
+      "p_draw": 0.217,
+      "p_away": 0.421,
+      "xg_home": 1.75,
+      "xg_away": 1.9,
+      "pick": "Away win",
+      "confidence": 0.421
+    },
+    {
+      "date": "14/12/2026",
+      "time": "20:00",
+      "home": "Hull",
+      "away": "Tottenham",
+      "p_home": 0.441,
+      "p_draw": 0.28,
+      "p_away": 0.278,
+      "xg_home": 1.3,
+      "xg_away": 0.97,
+      "pick": "Home win",
+      "confidence": 0.441
+    }
+  ]
 }
